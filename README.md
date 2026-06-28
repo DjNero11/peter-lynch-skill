@@ -175,6 +175,8 @@ and agentic clients; use the official
 [Client Showcase](https://agentskills.io/clients) to find instructions for your
 tool.
 
+Make sure that all .md files are included when you install the skill.
+
 ## Repository Structure
 
 ```text
