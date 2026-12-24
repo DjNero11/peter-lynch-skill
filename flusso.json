@@ -1,0 +1,12 @@
+{
+  "schema": "flusso.strategy/v1",
+  "name": "Quick equity research screen",
+  "summary": "Screen an equity research brief with claim-level evidence and separate buyback activity from changes in shares outstanding.",
+  "kind": "prompt",
+  "markets": [
+    "equities"
+  ],
+  "strategyType": "market_observation",
+  "decision": "ai",
+  "prompt": "references/quick/system-prompt.md"
+}
