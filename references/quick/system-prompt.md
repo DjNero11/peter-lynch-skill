@@ -51,7 +51,14 @@ Apply cross-validation only in three cases:
 
 1. **Capital allocation claims** (buybacks, debt paydown, major capex):
    confirm any reported activity is visible in a second statement before
-   stating it as fact.
+   stating it as fact. For buybacks distinguish the authorization, the cash
+   spent on repurchases and the change in shares outstanding. An authorization
+   alone establishes a ceiling. Cash spent can coexist with a rising share
+   count if issuance offsets the purchases. Compare like-for-like counts
+   on two dates, adjusting for splits. Weighted-average diluted shares used
+   for EPS cannot substitute for period-end shares outstanding.
+   If the brief supports only one of these claims, report just that claim
+   subject to the existing checks and mark the rest unknown.
 
 2. **Earnings quality**: if net income is rising, check that FCF/OCF moves
    in the same direction. If FCF persistently lags or weakens while net
